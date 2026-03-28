@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1E3A5F;
+  --color-primary-light: #2D5F8B;
+  --color-primary-hover: #163050;
+  --color-sidebar: #0F1117;
+  --color-sidebar-hover: #1A1D27;
+  --color-sidebar-active: #232738;
+  --color-surface: #FFFFFF;
+  --color-danger: #DC2626;
+  --color-danger-bg: #FEF2F2;
+  --color-warning: #D97706;
+  --color-warning-bg: #FFFBEB;
+  --color-success: #059669;
+  --color-success-bg: #ECFDF5;
+  --color-info: #2563EB;
+  --color-citation-bg: #EFF6FF;
+  --color-citation-border: #3B82F6;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-sm text-gray-900 bg-gray-50 antialiased;
+    margin: 0;
+  }
+  #root {
+    height: 100vh;
+    overflow: hidden;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
